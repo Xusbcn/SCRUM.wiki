@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Xusbcn/SCRUM/master/Scrum_BDD.PNG)
